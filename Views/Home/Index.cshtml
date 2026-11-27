@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Student Course Registration System</h1>
+    <p class="lead">Self-Learning Activity &mdash; ASP.NET Core MVC (.NET Technologies, 01CE1523)</p>
+    <p>Register for a course, view all registered students and open any student's details.</p>
+    <p>
+        <a asp-controller="Student" asp-action="Create" class="btn btn-primary">Register a Student</a>
+        <a asp-controller="Student" asp-action="Index" class="btn btn-secondary">View Registered Students</a>
+    </p>
+</div>
